@@ -29,6 +29,14 @@ It is developed as a learning project to explore frontend development, UI design
 🌐 Browser-based application.
 🖥️ Preview
 
+<div align="center">
+
+<!-- Add your Netflix Clone screenshots here -->
+
+<!-- ![Homepage](screenshots/homepage.png) -->
+
+Add your project screenshots or GIF here.
+
 
 
 </div>
