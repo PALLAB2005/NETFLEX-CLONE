@@ -17,6 +17,18 @@ The project aims to recreate a cinematic entertainment experience with an attrac
 
 It is developed as a learning project to explore frontend development, UI design, and interactive web experiences.
 
+✨ Features
+🎥 Netflix-inspired user interface.
+🔥 Attractive homepage design.
+🎬 Movie and TV show sections.
+🖼️ Movie poster and banner displays.
+▶️ Interactive buttons and navigation.
+📱 Responsive website layout.
+🎨 Modern dark-themed design.
+⚡ Smooth browsing experience.
+🌐 Browser-based application.
+🖥️ Preview
+
 
 
 </div>
