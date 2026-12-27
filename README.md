@@ -38,6 +38,5 @@ It is developed as a learning project to explore frontend development, UI design
 Add your project screenshots or GIF here.
 
 
-this is my repo
-anyone can be changed the code 
+
 </div>
