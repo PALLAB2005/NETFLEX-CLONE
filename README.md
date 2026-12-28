@@ -36,7 +36,7 @@ It is developed as a learning project to explore frontend development, UI design
 <!-- ![Homepage](screenshots/homepage.png) -->
 
 Add your project screenshots or GIF here.
-
+my work was amazing and your work was good 
 
 
 </div>
