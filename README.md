@@ -29,7 +29,7 @@ It is developed as a learning project to explore frontend development, UI design
 🌐 Browser-based application.
 🖥️ Preview
 
-<div align="center">
+<div align="center">dfffbgfdjttvbxnfhurhfyhdnmuggbfthffbrbdrif db nu dth bg gc dj k tu hg dh jt
 
 <!-- Add your Netflix Clone screenshots here -->
 
