@@ -37,6 +37,6 @@ It is developed as a learning project to explore frontend development, UI design
 
 Add your project screenshots or GIF here.
 my work was amazing and your work was good 
-
+work with no experience and I was thinking....
 
 </div>
